@@ -73,8 +73,8 @@ def main():
         cargo("build", "-p", "sb4-shaders")
         cargo("test","--no-run","-p","sb4-look","-p","sb4-render","-p","sb4-shaders")
         return
-    import mode, scene, raster
-    changed = base.sources((sys.modules[__name__], mode, scene, raster))
+    import mode, scene, raster, resize
+    changed = base.sources((sys.modules[__name__], mode, scene, raster, resize))
     cargo("run", "-p", "sb4-shaders")
     if args.test or args.test_only:
         cargo("test", "-p", "sb4-look", "p5_profile_tests")

@@ -61,7 +61,7 @@ def source_evidence(manifest):
         require(digest(build.TREE/f"crates/render/shaders/{key}.spv")==manifest[key]==parent[key],
                 f"changed shader {key}")
     source = (build.PREVIOUS/"src"/renderer).read_text(encoding="utf-8")
-    for name in ("mode","scene","raster"):
+    for name in ("mode","scene","raster","resize"):
         file = HERE/(name+".py")
         require(digest(file)==manifest["tools"]["tools/p61/"+file.name], f"changed {name} generator")
         if name!="mode":

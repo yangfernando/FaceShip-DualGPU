@@ -128,6 +128,8 @@ tools/p61/mode.py
 tools/p61/protection.py
 tools/p61/raster.py
 tools/p61/raster.rs
+tools/p61/resize.py
+tools/p61/resize.rs
 tools/p61/run.py
 tools/p61/scene.py
 tools/p61/scene.rs
