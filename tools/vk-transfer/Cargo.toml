@@ -1,0 +1,18 @@
+[package]
+name = "vk-transfer"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+ash = "0.38"
+anyhow = "1"
+serde_json = "1"
+
+[build-dependencies]
+naga = { version = "30", features = ["wgsl-in", "spv-out"] }
+
+[profile.release.build-override]
+opt-level = 0
+
+[workspace]

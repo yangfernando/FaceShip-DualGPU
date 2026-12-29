@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="618" viewBox="0 0 1180 618">
+<title>FaceShip P4.1，同一采样序号下两张卡各自的计算和传输时间窗</title>
+<rect width="1180" height="618" fill="#f6f8fb"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#182c43">
+<text x="38" y="51" text-anchor="start" font-size="27" font-weight="700" fill="#182c43">两端异步时，副卡可边算下一段边传上一段</text>
+<text x="38" y="86" text-anchor="start" font-size="16" font-weight="400" fill="#52667b">4K · 每像素 4 条路径 · 主卡 56% · 第 2 组第 501 次绘制</text>
+<rect x="868.00" y="61" width="23.00" height="14" rx="3" fill="#007c87"/>
+<text x="900" y="75" text-anchor="start" font-size="16" font-weight="400" fill="#182c43">局部弹射</text>
+<rect x="1005.00" y="61" width="23.00" height="14" rx="3" fill="#cd681d"/>
+<text x="1037" y="75" text-anchor="start" font-size="16" font-weight="400" fill="#182c43">分段传输</text>
+<text x="216" y="137" text-anchor="start" font-size="18" font-weight="700" fill="#182c43">主卡  01:00.0  ·  导入</text>
+<text x="216" y="169" text-anchor="middle" font-size="14" font-weight="400" fill="#52667b">0</text>
+<text x="298" y="169" text-anchor="middle" font-size="14" font-weight="400" fill="#52667b">2</text>
+<text x="380" y="169" text-anchor="middle" font-size="14" font-weight="400" fill="#52667b">4</text>
+<text x="462" y="169" text-anchor="middle" font-size="14" font-weight="400" fill="#52667b">6</text>
+<text x="544" y="169" text-anchor="middle" font-size="14" font-weight="400" fill="#52667b">8</text>
+<text x="626" y="169" text-anchor="middle" font-size="14" font-weight="400" fill="#52667b">10</text>
+<text x="37" y="216" text-anchor="start" font-size="18" font-weight="700" fill="#182c43">串行传输</text>
+<text x="37" y="257" text-anchor="start" font-size="14" font-weight="400" fill="#52667b">同卡重叠时长</text>
+<rect x="216.00" y="183" width="431.00" height="53" rx="3" fill="#e7edf3"/>
+<rect x="216.00" y="183" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="298.00" y="183" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="380.00" y="183" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="462.00" y="183" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="544.00" y="183" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="626.00" y="183" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="216.00" y="188" width="274.20" height="18" rx="2" fill="#007c87"/>
+<rect x="498.21" y="212" width="20.73" height="18" rx="2" fill="#cd681d"/>
+<rect x="519.16" y="212" width="20.80" height="18" rx="2" fill="#cd681d"/>
+<rect x="540.17" y="212" width="20.80" height="18" rx="2" fill="#cd681d"/>
+<rect x="584.62" y="212" width="22.09" height="18" rx="2" fill="#cd681d"/>
+<text x="216" y="258" text-anchor="start" font-size="16" font-weight="400" fill="#182c43">0.000 ms</text>
+<text x="37" y="335" text-anchor="start" font-size="18" font-weight="700" fill="#182c43">仅主卡异步</text>
+<text x="37" y="376" text-anchor="start" font-size="14" font-weight="400" fill="#52667b">同卡重叠时长</text>
+<rect x="216.00" y="302" width="431.00" height="53" rx="3" fill="#e7edf3"/>
+<rect x="216.00" y="302" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="298.00" y="302" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="380.00" y="302" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="462.00" y="302" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="544.00" y="302" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="626.00" y="302" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="216.00" y="307" width="275.73" height="18" rx="2" fill="#007c87"/>
+<rect x="333.95" y="331" width="20.73" height="18" rx="2" fill="#cd681d"/>
+<rect x="442.76" y="331" width="20.81" height="18" rx="2" fill="#cd681d"/>
+<rect x="537.66" y="331" width="20.80" height="18" rx="2" fill="#cd681d"/>
+<rect x="587.76" y="331" width="20.81" height="18" rx="2" fill="#cd681d"/>
+<text x="216" y="377" text-anchor="start" font-size="16" font-weight="700" fill="#182c43">1.013 ms</text>
+<text x="37" y="454" text-anchor="start" font-size="18" font-weight="700" fill="#182c43">两端异步</text>
+<text x="37" y="495" text-anchor="start" font-size="14" font-weight="400" fill="#52667b">同卡重叠时长</text>
+<rect x="216.00" y="421" width="431.00" height="53" rx="3" fill="#e7edf3"/>
+<rect x="216.00" y="421" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="298.00" y="421" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="380.00" y="421" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="462.00" y="421" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="544.00" y="421" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="626.00" y="421" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="216.00" y="426" width="275.45" height="18" rx="2" fill="#007c87"/>
+<rect x="330.80" y="450" width="20.73" height="18" rx="2" fill="#cd681d"/>
+<rect x="418.55" y="450" width="20.81" height="18" rx="2" fill="#cd681d"/>
+<rect x="491.61" y="450" width="20.80" height="18" rx="2" fill="#cd681d"/>
+<rect x="521.51" y="450" width="22.08" height="18" rx="2" fill="#cd681d"/>
+<text x="216" y="496" text-anchor="start" font-size="16" font-weight="700" fill="#182c43">1.013 ms</text>
+<text x="687" y="137" text-anchor="start" font-size="18" font-weight="700" fill="#182c43">副卡  03:00.0  ·  导出</text>
+<text x="687" y="169" text-anchor="middle" font-size="14" font-weight="400" fill="#52667b">0</text>
+<text x="769" y="169" text-anchor="middle" font-size="14" font-weight="400" fill="#52667b">2</text>
+<text x="851" y="169" text-anchor="middle" font-size="14" font-weight="400" fill="#52667b">4</text>
+<text x="933" y="169" text-anchor="middle" font-size="14" font-weight="400" fill="#52667b">6</text>
+<text x="1015" y="169" text-anchor="middle" font-size="14" font-weight="400" fill="#52667b">8</text>
+<text x="1097" y="169" text-anchor="middle" font-size="14" font-weight="400" fill="#52667b">10</text>
+<rect x="687.00" y="183" width="431.00" height="53" rx="3" fill="#e7edf3"/>
+<rect x="687.00" y="183" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="769.00" y="183" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="851.00" y="183" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="933.00" y="183" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="1015.00" y="183" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="1097.00" y="183" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="687.00" y="188" width="120.08" height="18" rx="2" fill="#007c87"/>
+<rect x="839.18" y="188" width="82.48" height="18" rx="2" fill="#007c87"/>
+<rect x="949.52" y="188" width="67.88" height="18" rx="2" fill="#007c87"/>
+<rect x="1043.19" y="188" width="28.91" height="18" rx="2" fill="#007c87"/>
+<rect x="818.03" y="212" width="20.90" height="18" rx="2" fill="#cd681d"/>
+<rect x="928.33" y="212" width="20.94" height="18" rx="2" fill="#cd681d"/>
+<rect x="1021.99" y="212" width="20.92" height="18" rx="2" fill="#cd681d"/>
+<rect x="1072.75" y="212" width="20.93" height="18" rx="2" fill="#cd681d"/>
+<text x="687" y="258" text-anchor="start" font-size="16" font-weight="400" fill="#182c43">0.000 ms</text>
+<rect x="687.00" y="302" width="431.00" height="53" rx="3" fill="#e7edf3"/>
+<rect x="687.00" y="302" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="769.00" y="302" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="851.00" y="302" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="933.00" y="302" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="1015.00" y="302" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="1097.00" y="302" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="687.00" y="307" width="120.56" height="18" rx="2" fill="#007c87"/>
+<rect x="840.33" y="307" width="82.79" height="18" rx="2" fill="#007c87"/>
+<rect x="950.48" y="307" width="68.17" height="18" rx="2" fill="#007c87"/>
+<rect x="1044.41" y="307" width="28.89" height="18" rx="2" fill="#007c87"/>
+<rect x="819.18" y="331" width="20.90" height="18" rx="2" fill="#cd681d"/>
+<rect x="929.30" y="331" width="20.91" height="18" rx="2" fill="#cd681d"/>
+<rect x="1023.22" y="331" width="20.93" height="18" rx="2" fill="#cd681d"/>
+<rect x="1074.06" y="331" width="20.93" height="18" rx="2" fill="#cd681d"/>
+<text x="687" y="377" text-anchor="start" font-size="16" font-weight="400" fill="#182c43">0.000 ms</text>
+<rect x="687.00" y="421" width="431.00" height="53" rx="3" fill="#e7edf3"/>
+<rect x="687.00" y="421" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="769.00" y="421" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="851.00" y="421" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="933.00" y="421" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="1015.00" y="421" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="1097.00" y="421" width="1.00" height="53" rx="0" fill="#ccd6e0"/>
+<rect x="687.00" y="426" width="120.65" height="18" rx="2" fill="#007c87"/>
+<rect x="819.36" y="426" width="82.94" height="18" rx="2" fill="#007c87"/>
+<rect x="908.91" y="426" width="68.15" height="18" rx="2" fill="#007c87"/>
+<rect x="982.25" y="426" width="28.96" height="18" rx="2" fill="#007c87"/>
+<rect x="821.06" y="450" width="20.86" height="18" rx="2" fill="#cd681d"/>
+<rect x="910.35" y="450" width="20.91" height="18" rx="2" fill="#cd681d"/>
+<rect x="983.78" y="450" width="20.92" height="18" rx="2" fill="#cd681d"/>
+<rect x="1013.59" y="450" width="20.94" height="18" rx="2" fill="#cd681d"/>
+<text x="687" y="496" text-anchor="start" font-size="16" font-weight="700" fill="#182c43">1.529 ms</text>
+<text x="38" y="562" text-anchor="start" font-size="15" font-weight="400" fill="#52667b">横轴为毫秒。每张卡从自身的首次弹射开始计时，两列没有共用时间零点。</text>
+<text x="38" y="591" text-anchor="start" font-size="15" font-weight="400" fill="#52667b">数据取自 p41-4p-56 的单次绘制。图中不含前序场景构建、后续降噪和光栅工作。</text>
+</g></svg>

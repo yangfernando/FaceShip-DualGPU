@@ -1,0 +1,67 @@
+"""Layer the remaining P4 steps on P4.1 in a private source and target tree."""
+from pathlib import Path
+import argparse
+import importlib.util
+import json
+import os
+import subprocess
+import sys
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+BUILD = ROOT / "build/p4next"
+TREE = BUILD / "src"
+TARGET = BUILD / "target"
+EXE = TARGET / "release/sb4-game.exe"
+P2, P3, P4 = (HERE.parent / name for name in ("p2", "p3", "p4"))
+P41 = HERE.parent/"p41"
+sys.path.extend([str(P41),str(P4)])
+spec = importlib.util.spec_from_file_location("p41base", P4 / "build.py")
+base = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(base)
+COMMIT = base.COMMIT
+digest = base.digest
+base.BUILD, base.TREE, base.TARGET, base.EXE = BUILD, TREE, TARGET, EXE
+base.base.BUILD, base.base.TREE, base.base.ARCHIVE = BUILD, TREE, BUILD/"sources.zip"
+
+
+def patch(tree):
+    dest = tree / "crates/render/src/renderer.rs"
+    with dest.open("a", encoding="utf-8", newline="\n") as out:
+        out.write("\n" + (P41 / "mode.rs").read_text(encoding="utf-8"))
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--warm", action="store_true")
+    parser.add_argument("--test", action="store_true")
+    parser.add_argument("--jobs", type=int, default=10, choices=range(1,17))
+    args = parser.parse_args()
+    base.base.generate()
+    env = dict(os.environ, CARGO_HOME=str(ROOT/"build/p0/cargo"), CARGO_TARGET_DIR=str(TARGET),
+               TEMP=str(ROOT/"build/p0/tmp"), TMP=str(ROOT/"build/p0/tmp"), CARGO_BUILD_JOBS=str(args.jobs))
+
+    def cargo(action, *extra, game=False):
+        subprocess.run(["cargo", action, "--offline", "--locked", *extra],
+                       env=env, cwd=TREE/"game" if game else TREE, check=True)
+
+    if args.warm:
+        cargo("build", "--release", game=True)
+        cargo("build", "-p", "sb4-shaders")
+        return
+    import bench, async_bridge, async_trace, local, adaptive, budget
+    changed = base.sources((sys.modules[__name__], bench, async_bridge, async_trace, local, adaptive, budget))
+    cargo("run", "-p", "sb4-shaders")
+    if args.test:
+        cargo("test", "-p", "sb4-render", "-p", "sb4-shaders")
+    cargo("build", "--release", game=True)
+    manifest = dict(commit=COMMIT, sources=changed, stable_emitters=True,
+                    tools={p.relative_to(ROOT).as_posix():digest(p) for d in (P2,P3,P4,P41,HERE)
+                           for p in sorted(d.iterdir()) if p.is_file()},
+                    pathtrace=digest(TREE/"crates/render/shaders/pathtrace.spv"),exe=digest(EXE))
+    (BUILD/"manifest.json").write_text(json.dumps(manifest,indent=2))
+    print(EXE, manifest["exe"])
+
+
+if __name__=="__main__":
+    main()

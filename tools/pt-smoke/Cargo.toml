@@ -1,0 +1,12 @@
+[package]
+name = "pt-smoke"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+ash = "0.38"
+serde_json = "1"
+sha2 = "0.10"
+
+[workspace]
